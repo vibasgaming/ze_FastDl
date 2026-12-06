@@ -1,0 +1,15 @@
+/maps/ze_inferno_v1.bsp
+/maps/ze_inferno_v1.res
+/gfx/env/blood_bk.tga
+/gfx/env/blood_dn.tga
+/gfx/env/blood_ft.tga
+/gfx/env/blood_lf.tga
+/gfx/env/blood_rt.tga
+/gfx/env/blood_up.tga
+/models/ze_telohh/fireplace.mdl
+/models/ze_telohh/skeleton.mdl
+/models/ze_telohh/zombie.mdl
+/models/ze_telohh/zombiegibs1.mdl
+/models/ze_telohh/zombiet.mdl
+/sound/ze_telohh/explo.wav
+/sound/ze_telohh/explo1.wav
